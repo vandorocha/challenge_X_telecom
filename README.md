@@ -23,6 +23,7 @@ Este projeto realiza uma análise exploratória de dados (EDA) sobre a evasão d
 - Python (Pandas, Seaborn, Matplotlib)
 - Google Colab
 - JSON (como fonte de dados)
+
 🎯🚀📊 **[📁 RESULTADOS DA ANÁLISE](https://github.com/vandorocha/challenge_X_telecom/blob/main/TelecomX_BR.ipynb)** 📊🚀🎯
 
 > **Clique no link acima para visualizar o relatório final desta análise detalhada!**
